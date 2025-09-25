@@ -1,0 +1,14 @@
+streamlit
+langchain
+langchain_community
+openai
+faiss-cpu
+langchain-openai 
+langchain_core
+unstructured
+rank_bm25 
+nltk
+tiktoken
+sentence-transformers
+redis
+msoffcrypto-tool
